@@ -1,0 +1,13 @@
+C:\LIG3\Vb.net\pressing\bin\Debug\pressing.exe.config
+C:\LIG3\Vb.net\pressing\bin\Debug\pressing.exe
+C:\LIG3\Vb.net\pressing\bin\Debug\pressing.pdb
+C:\LIG3\Vb.net\pressing\bin\Debug\pressing.xml
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.vbproj.AssemblyReference.cache
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.Resources.resources
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.pressing.resources
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.vbproj.GenerateResource.cache
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.vbproj.CoreCompileInputs.cache
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.exe
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.xml
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.pdb
+C:\LIG3\Vb.net\pressing\obj\Debug\pressing.exe.config
